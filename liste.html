@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="mesStyles.css">
+<script src="controles.js"></script>
+</head>
+<body>
+
+<h1 id="h2" align="center">Liste des soins</h2>
+
+<form method="post" action="liste.php"  onsubmit="return verif3()">
+<table align="center">
+<tr>
+<td>Matricule :</td>
+<td><input type="text" name="m" id="matricule"></td>
+</tr>
+<tr>
+    <td>Nom : (d'assuré)</td>
+    <td><input type="text" name="nom" id="z3">
+    </td>
+  </tr>
+
+  <tr>
+    <td>Prénom : (d'assuré)</td>
+    <td><input type="text" name="pren" id="z4">
+    </td>
+  </tr>
+<tr>
+<td>Date début :</td>
+<td><input type="date" name="db" id="ddebut"></td>
+</tr>
+
+<tr>
+<td>Date fin :</td>
+<td><input type="date" name="df" id="dfin"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<button type="submit">Lister</button>
+<button type="reset">Annuler</button>
+</td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>

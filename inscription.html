@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="mesStyles.css" />
+    <script src="controles.js"></script>
+  </head>
+  <body>
+    <h1 align="center" id="h2">Inscription d’un(e) assuré(e)</h2>
+    <form method="post" action="inscription.php"  onsubmit="return verif1()">
+      <table align="center">
+        <tr>
+          <td>Matricule :</td>
+          <td><input type="text" name="m" id="matricule"></td>
+        </tr>
+
+        <tr>
+        <td>N°CIN : </td>
+          <td><input type="text" name="cin" id="cin"></td>
+        </tr>
+
+        <tr>
+          <td>Nom : (d'assuré)</td>
+          <td><input type="text" name="nom" id="z3">
+          </td>
+        </tr>
+
+        <tr>
+          <td>Prénom : (d'assuré)</td>
+          <td><input type="text" name="pren" id="z4">
+          </td>
+        </tr>
+
+        <tr>
+          <td>Etat civil :</td>
+          <td>
+            <input type="radio" name="a" id="z5" value="C"> Célibataire
+            <input type="radio" name="a" id="z6" value="M"> Marié(e)
+            <input type="radio" name="a" id="z7" value="D"> Divorcé(e)
+          </td>
+        </tr>
+        <tr>
+          <td>Nombre d’enfants du pére :</td>
+          <td><input type="number" name="Nb" id="z8"></td>
+        </tr>
+        <tr>
+          <td>Etat sociale :</td>
+          <td>
+            <input type="checkbox"  id="z" value="P"> Parent
+            <input type="checkbox" id="m" value="E"> Enfant
+            <input type="checkbox"  id="h" value="R"> Responsable
+          </td>
+        </tr>
+        <td>Metier :</td>
+        <td>
+          <input type="checkbox"  id="e" value="T"> Etudiant
+          <input type="checkbox" id="t" value="V"> Travailler
+          <input type="checkbox" id="l" value="l"> sans Travaile
+        </td>
+      </tr>
+      <tr>
+        <td>Age d'assuré :</td>
+        <td><input type="number" id="z9"></td>
+      </tr>
+        <tr>
+          <td>Type d’assurance :</td>
+          <td>
+            <select name="s" id="s">
+              <option value="0">Choisir le type d’assurance</option>
+              <option value="1">Santé Publique </option>
+              <option value="2">Médecin de famille</option>
+              <option value="3">Remboursement des dépenses</option>
+          </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <button type="submit">Inscrire</button>
+            <button type="reset">Annuler</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
+
+
+
+
+

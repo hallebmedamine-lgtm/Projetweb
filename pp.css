@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #145da0, #0c2d48, #2e8bc0);
+    background-size: 300% 300%;
+    animation: bgAnimation 10s ease infinite;
+}
+
+/* Animation background */
+@keyframes bgAnimation {
+    0% { background-position: left; }
+    50% { background-position: right; }
+    100% { background-position: left; }
+}
+
+/* Container */
+.login-container {
+    width: 350px;
+    padding: 35px;
+
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    text-align: center;
+    color: white;
+
+    animation: fadeIn 1s ease;
+}
+
+/* Animation apparition */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Title */
+.login-container h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* Inputs */
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+
+    border: none;
+    border-radius: 8px;
+    outline: none;
+
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 14px;
+}
+
+/* Placeholder color */
+.login-container input::placeholder {
+    color: #ddd;
+}
+
+/* Focus effect */
+.login-container input:focus {
+    background: rgba(255,255,255,0.3);
+}
+
+/* Button */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #2e8bc0;
+    color: white;
+    font-size: 16px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover button */
+.login-container button:hover {
+    background: #145da0;
+    transform: scale(1.05);
+}
+
+/* Links */
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Login CNAM</title>
+    <link rel="stylesheet" href="pp.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>🔐 Connexion CNAM</h2>
+
+    <form onsubmit="return login()">
+        <input type="text" id="matricule" placeholder="Nom" required>
+        <input type="password" id="password" placeholder="Mot de passe" required>
+
+        <button type="submit">Connexion</button>
+    </form>
+
+    <div class="links">
+        <a href="#">Inscription</a> |
+        <a href="#">Mot de passe oublié ?</a>
+    </div>
+</div>
+
+<script>
+function login() {
+    let m = document.getElementById("matricule").value;
+    let p = document.getElementById("password").value;
+
+    if(m === "admin" && p === "1234"){
+        localStorage.setItem("connecte", "oui");
+        window.location.href = "inscription.html";
+    } else {
+        alert("❌ Informations incorrectes !");
+    }
+    return false;
+}
+</script>
+</body>
+</html>

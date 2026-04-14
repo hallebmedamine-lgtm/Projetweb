@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="mesStyles.css">
+<script src="controles.js"></script>
+</head>
+<body>
+
+<h1 id="h2" align="center">Saisie d’un soin</h2>
+
+<form method="post" action="Soin.php"  onsubmit="return verif2()">
+<table align="center">
+<tr>
+<td>Matricule :</td>
+<td><input type="text" name="m" id="matricule"></td>
+</tr>
+
+<tr>
+<td>Date du soin :</td>
+<td><input type="date" name="ds" id="dsoin"></td>
+</tr>
+
+<tr>
+<td>Montant :</td>
+<td><input type="number" name="ms" id="msoin"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<button type="submit">Confirmer</button>
+<button type="reset">Annuler</button>
+</td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>
